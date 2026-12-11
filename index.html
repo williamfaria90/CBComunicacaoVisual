@@ -41,10 +41,10 @@ h1,h2,h3,.brand{font-family:Montserrat,sans-serif;line-height:1.15}
 /* header */
 header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
 header.scrolled{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 4px 24px -12px rgba(11,31,77,.25)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
-.brand{display:flex;align-items:center;gap:.7rem;font-weight:800;color:#fff;font-size:1.05rem}
-.brand img{height:38px;width:auto;background:#fff;border-radius:10px;padding:5px 7px}
-.brand small{display:block;font-weight:600;font-size:.62rem;letter-spacing:.3em;color:var(--sky)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:96px}
+.brand{display:flex;align-items:center;gap:.9rem;font-weight:800;color:#fff;font-size:1.3rem}
+.brand img{height:64px;width:auto;background:#fff;border-radius:14px;padding:8px 11px;box-shadow:0 8px 20px -10px rgba(0,0,0,.5)}
+.brand small{display:block;font-weight:600;font-size:.78rem;letter-spacing:.34em;color:var(--sky)}
 header.scrolled .brand{color:var(--navy)}
 .menu{display:flex;gap:2rem;align-items:center}
 .menu a{color:rgba(255,255,255,.9);font-weight:500;font-size:.93rem}
@@ -171,7 +171,7 @@ form .btn{width:100%;justify-content:center;margin-top:1.2rem;position:relative}
 footer{background:#071535;color:rgba(255,255,255,.7);padding:56px 0 28px}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
 .flogo{background:#fff;border-radius:16px;padding:14px 18px;display:inline-block;margin-bottom:1rem}
-.flogo img{height:70px;width:auto}
+.flogo img{height:110px;width:auto}
 footer h5{font-family:Montserrat;color:#fff;font-size:.95rem;margin-bottom:1rem}
 footer li{list-style:none;margin-bottom:.5rem;font-size:.92rem}
 footer a:hover{color:#5cc8ff}
@@ -205,7 +205,8 @@ footer a:hover{color:#5cc8ff}
   .why-img .tag{right:12px}
 }
 @media (max-width:760px){
-  .menu{position:fixed;inset:78px 0 auto 0;background:#fff;flex-direction:column;padding:1.5rem;gap:1.2rem;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-130%);transition:.35s}
+  .brand img{height:50px}.brand{font-size:1.05rem}
+  .menu{position:fixed;inset:96px 0 auto 0;background:#fff;flex-direction:column;padding:1.5rem;gap:1.2rem;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-130%);transition:.35s}
   .menu.open{transform:none}
   .menu a{color:var(--ink)!important}
   .burger{display:block}
