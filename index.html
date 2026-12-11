@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CB Comunicação Visual | Adesivação e Plotagem em BH</title>
+<meta name="claude:search" content="Site institucional de uma empresa de comunicação visual e adesivação em Belo Horizonte. Apresenta serviços de plotagem de armários, cozinhas, banheiros, frigobar, papel de parede, vitrines e veículos, com portfólio de fotos e formulário de orçamento pelo WhatsApp. Visual azul em degradê, moderno, estilo landing page.">
+<meta property="og:title" content="CB Comunicação Visual — Adesivação e Plotagem em BH"><meta property="og:image" content="img/cozinha-azul.jpg">
+<meta name="description" content="CB Comunicação Visual — há mais de 18 anos em Belo Horizonte. Adesivação de imóveis, plotagem de armários, cozinhas, banheiros, frigobar, papel de parede personalizado, vitrines e veículos. Sem quebra-quebra e sem sujeira.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1f4d; --navy2:#0f2e6e; --blue:#1565d8; --sky:#22a6ef; --ice:#eaf5fe;
+  --ink:#0e1a33; --muted:#5b6782; --line:#e3e9f3; --white:#fff;
+  --grad:linear-gradient(135deg,#0f2e6e 0%,#1565d8 55%,#22a6ef 100%);
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.brand{font-family:Montserrat,sans-serif;line-height:1.15}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:Montserrat,sans-serif;font-weight:700;font-size:.95rem;padding:.95rem 1.6rem;border-radius:999px;transition:.25s;cursor:pointer;border:0}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 28px -10px rgba(21,101,216,.7)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px rgba(21,101,216,.8)}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn svg{width:20px;height:20px}
+.eyebrow{display:inline-block;font-family:Montserrat;font-weight:700;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin-bottom:.8rem}
+.section{padding:96px 0}
+.section-head{max-width:640px;margin-bottom:48px}
+.section-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:800;color:var(--navy)}
+.section-head p{color:var(--muted);margin-top:.8rem;font-size:1.05rem}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+header.scrolled{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 4px 24px -12px rgba(11,31,77,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:.7rem;font-weight:800;color:#fff;font-size:1.05rem}
+.brand img{height:38px;width:auto;background:#fff;border-radius:10px;padding:5px 7px}
+.brand small{display:block;font-weight:600;font-size:.62rem;letter-spacing:.3em;color:var(--sky)}
+header.scrolled .brand{color:var(--navy)}
+.menu{display:flex;gap:2rem;align-items:center}
+.menu a{color:rgba(255,255,255,.9);font-weight:500;font-size:.93rem}
+.menu a:hover{color:#fff}
+header.scrolled .menu a{color:var(--ink)}
+header.scrolled .menu a:hover{color:var(--blue)}
+.menu .btn{padding:.7rem 1.2rem;color:#fff!important}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer}
+header.scrolled .burger{color:var(--navy)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.hero-bg{position:absolute;inset:0;background:url(img/cozinha-azul.jpg) center 35%/cover}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,22,58,.96) 0%,rgba(11,31,77,.88) 42%,rgba(21,101,216,.35) 100%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;padding-top:90px}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.1rem);font-weight:800;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,#5cc8ff,#9fe0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.15rem;color:rgba(255,255,255,.82);max-width:540px;margin:1.3rem 0 2rem}
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.2rem}
+.tags span{font-size:.85rem;font-weight:600;padding:.45rem .9rem;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.tags span::before{content:"✓ ";color:#5cc8ff}
+.cta-row{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-cards{position:relative;height:520px}
+.hero-cards figure{position:absolute;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:4px solid rgba(255,255,255,.9)}
+.hero-cards figure img{width:100%;height:100%;object-fit:cover}
+.hc1{width:62%;height:78%;right:0;top:0}
+.hc2{width:50%;height:52%;left:0;bottom:0}
+.hc-badge{position:absolute;left:8%;top:12%;background:#fff;color:var(--navy);border-radius:16px;padding:1rem 1.2rem;box-shadow:0 20px 40px -15px rgba(0,0,0,.5);z-index:2}
+.hc-badge b{font-family:Montserrat;font-size:2rem;font-weight:800;display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.hc-badge span{font-size:.8rem;font-weight:600;color:var(--muted)}
+
+/* stats */
+.stats{background:var(--navy);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:38px 0}
+.stat{text-align:center;padding:.5rem;border-right:1px solid rgba(255,255,255,.1)}
+.stat:last-child{border:0}
+.stat b{font-family:Montserrat;font-size:2.2rem;font-weight:800;color:#5cc8ff;display:block}
+.stat span{font-size:.9rem;color:rgba(255,255,255,.75)}
+
+/* services */
+.services{background:linear-gradient(180deg,#fff 0%,var(--ice) 100%)}
+.grid-svc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.svc:hover{transform:translateY(-6px);box-shadow:0 26px 50px -24px rgba(11,31,77,.35);border-color:transparent}
+.svc .ph{height:210px;overflow:hidden;position:relative}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.svc:hover .ph img{transform:scale(1.06)}
+.svc .ph .ico{position:absolute;left:18px;bottom:-22px;width:48px;height:48px;border-radius:14px;background:var(--grad);display:grid;place-items:center;color:#fff;box-shadow:0 10px 20px -8px rgba(21,101,216,.8)}
+.svc .ico svg{width:24px;height:24px}
+.svc .bd{padding:34px 22px 24px}
+.svc h3{font-size:1.15rem;color:var(--navy);margin-bottom:.5rem}
+.svc p{color:var(--muted);font-size:.95rem}
+.svc ul{list-style:none;margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.svc li{font-size:.75rem;font-weight:600;color:var(--blue);background:var(--ice);padding:.3rem .65rem;border-radius:999px}
+
+/* why */
+.why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.why-img{position:relative}
+.why-img img{border-radius:24px;width:100%;height:560px;object-fit:cover;object-position:center 20%}
+.why-img .tag{position:absolute;right:-18px;bottom:40px;background:var(--grad);color:#fff;padding:1.1rem 1.4rem;border-radius:18px;font-family:Montserrat;font-weight:700;box-shadow:0 20px 40px -15px rgba(21,101,216,.8);max-width:240px;line-height:1.3}
+.feats{display:grid;gap:1.1rem;margin-top:2rem}
+.feat{display:flex;gap:1rem;align-items:flex-start;padding:1.1rem;border-radius:16px;border:1px solid var(--line);transition:.25s}
+.feat:hover{border-color:var(--sky);background:var(--ice)}
+.feat .n{flex:none;width:44px;height:44px;border-radius:12px;background:var(--ice);color:var(--blue);display:grid;place-items:center}
+.feat .n svg{width:22px;height:22px}
+.feat h4{font-family:Montserrat;color:var(--navy);font-size:1rem;margin-bottom:.15rem}
+.feat p{color:var(--muted);font-size:.93rem}
+
+/* before after */
+.ba{background:var(--navy);color:#fff;overflow:hidden}
+.ba .section-head h2{color:#fff}
+.ba .section-head p{color:rgba(255,255,255,.7)}
+.ba .eyebrow{color:#5cc8ff}
+.ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ba-card{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:3/4;background:#000}
+.ba-card img{width:100%;height:100%;object-fit:cover}
+.ba-card .cap{position:absolute;inset:auto 0 0 0;padding:1.4rem;background:linear-gradient(transparent,rgba(5,14,38,.92));}
+.ba-card .cap b{font-family:Montserrat;font-size:1.05rem;display:block}
+.ba-card .cap span{font-size:.85rem;color:rgba(255,255,255,.75)}
+.pill{position:absolute;top:14px;left:14px;background:#fff;color:var(--navy);font-family:Montserrat;font-weight:800;font-size:.7rem;letter-spacing:.12em;padding:.35rem .7rem;border-radius:999px}
+
+/* gallery */
+.gal{columns:4 240px;column-gap:16px}
+.gal figure{break-inside:avoid;margin-bottom:16px;border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in}
+.gal img{width:100%;transition:.5s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;inset:auto 0 0 0;padding:.9rem 1rem;color:#fff;font-weight:600;font-size:.88rem;background:linear-gradient(transparent,rgba(5,14,38,.85));opacity:0;transition:.3s}
+.gal figure:hover figcaption{opacity:1}
+.gal-cta{text-align:center;margin-top:2.5rem}
+.btn-outline{border:2px solid var(--blue);color:var(--blue)}
+.btn-outline:hover{background:var(--blue);color:#fff}
+
+/* steps */
+.steps{background:var(--ice)}
+.step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:28px 22px;position:relative;border:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:Montserrat;font-weight:800;font-size:2.6rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;margin-bottom:.6rem;line-height:1}
+.step h4{font-family:Montserrat;color:var(--navy);margin-bottom:.4rem}
+.step p{color:var(--muted);font-size:.93rem}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:start}
+.cinfo{display:grid;gap:1rem;margin-top:1.8rem}
+.ci{display:flex;gap:1rem;align-items:center;padding:1.1rem 1.2rem;border:1px solid var(--line);border-radius:16px;transition:.25s}
+a.ci:hover{border-color:var(--sky);background:var(--ice)}
+.ci .n{width:46px;height:46px;flex:none;border-radius:12px;background:var(--grad);color:#fff;display:grid;place-items:center}
+.ci .n svg{width:22px;height:22px}
+.ci small{display:block;color:var(--muted);font-size:.8rem}
+.ci b{font-family:Montserrat;color:var(--navy)}
+form{background:var(--navy);color:#fff;border-radius:24px;padding:2.2rem;box-shadow:0 30px 60px -30px rgba(11,31,77,.7);position:relative;overflow:hidden}
+form::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(34,166,239,.35),transparent 70%);right:-120px;top:-120px}
+form h3{font-size:1.5rem;margin-bottom:.3rem;position:relative}
+form > p{color:rgba(255,255,255,.7);margin-bottom:1.4rem;font-size:.95rem;position:relative}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;position:relative}
+.fg .full{grid-column:1/-1}
+label{font-size:.8rem;font-weight:600;color:rgba(255,255,255,.8);display:block;margin-bottom:.3rem}
+input,select,textarea{width:100%;font:inherit;padding:.85rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff;outline:none;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--sky);background:rgba(255,255,255,.12)}
+select option{color:#000}
+textarea{min-height:100px;resize:vertical}
+form .btn{width:100%;justify-content:center;margin-top:1.2rem;position:relative}
+
+/* footer */
+footer{background:#071535;color:rgba(255,255,255,.7);padding:56px 0 28px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
+.flogo{background:#fff;border-radius:16px;padding:14px 18px;display:inline-block;margin-bottom:1rem}
+.flogo img{height:70px;width:auto}
+footer h5{font-family:Montserrat;color:#fff;font-size:.95rem;margin-bottom:1rem}
+footer li{list-style:none;margin-bottom:.5rem;font-size:.92rem}
+footer a:hover{color:#5cc8ff}
+.copy{border-top:1px solid rgba(255,255,255,.08);margin-top:2.5rem;padding-top:1.4rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+/* whatsapp float */
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);animation:pulse 2.4s infinite}
+.wa svg{width:32px;height:32px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(4,10,28,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:4vh 4vw}
+.lb.open{display:flex}
+.lb img{max-height:88vh;max-width:92vw;border-radius:12px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.6rem;cursor:pointer}
+.lb .x{top:20px;right:20px}.lb .p{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+.lb p{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fff;font-weight:600}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero .wrap,.why .wrap,.contact .wrap{grid-template-columns:1fr}
+  .hero-cards{height:380px;max-width:520px}
+  .grid-svc,.ba-grid{grid-template-columns:1fr 1fr}
+  .step-grid{grid-template-columns:1fr 1fr}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border:0}
+  .fgrid{grid-template-columns:1fr}
+  .why-img img{height:420px}
+  .why-img .tag{right:12px}
+}
+@media (max-width:760px){
+  .menu{position:fixed;inset:78px 0 auto 0;background:#fff;flex-direction:column;padding:1.5rem;gap:1.2rem;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-130%);transition:.35s}
+  .menu.open{transform:none}
+  .menu a{color:var(--ink)!important}
+  .burger{display:block}
+  .grid-svc,.ba-grid,.step-grid{grid-template-columns:1fr}
+  .section{padding:72px 0}
+  .hero-cards{display:none}
+  .fg{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#" class="brand"><img src="img/mark.png" alt="CB"><div>CB COMUNICAÇÃO<small>VISUAL</small></div></a>
+    <nav class="menu" id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#transformacoes">Transformações</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#contato" class="btn btn-primary">Orçamento grátis</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menu"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="color:#5cc8ff">Adesivação &amp; Plotagem · BH/MG</span>
+      <h1>Sua casa <span>nova</span>,<br>sem reforma.</h1>
+      <p class="lead">Há mais de 18 anos transformando um simples adesivo em grandes ideias. Plotamos armários, cozinhas, banheiros, eletrodomésticos, paredes, vitrines e veículos em Belo Horizonte e região.</p>
+      <div class="tags"><span>Sem quebra-quebra</span><span>Sem sujeira</span><span>Pode molhar</span><span>Acabamento profissional</span></div>
+      <div class="cta-row">
+        <a class="btn btn-primary wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento.">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+          Orçamento no WhatsApp</a>
+        <a class="btn btn-ghost" href="#portfolio">Ver trabalhos</a>
+      </div>
+    </div>
+    <div class="hero-cards">
+      <div class="hc-badge"><b>18+</b><span>anos de experiência</span></div>
+      <figure class="hc1"><img src="img/safari.jpg" alt="Papel de parede safári aplicado em quarto infantil"></figure>
+      <figure class="hc2"><img src="img/cozinha-marmore.jpg" alt="Aplicação de adesivo efeito mármore em cozinha"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="stat"><b data-count="18">0</b><span>anos no mercado</span></div>
+    <div class="stat"><b data-count="1700" data-suffix="+">0</b><span>trabalhos publicados</span></div>
+    <div class="stat"><b data-count="13" data-suffix=" mil">0</b><span>seguidores no Instagram</span></div>
+    <div class="stat"><b>BH</b><span>e região metropolitana</span></div>
+  </div>
+</section>
+
+<section class="section services" id="servicos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">O que fazemos</span>
+      <h2>Tudo em adesivação e comunicação visual</h2>
+      <p>Da sua cozinha à fachada da sua loja: renovamos ambientes, móveis e veículos com adesivos de alta qualidade e aplicação caprichada.</p>
+    </div>
+    <div class="grid-svc">
+      <article class="svc reveal">
+        <div class="ph"><img src="img/cozinha-azul.jpg" alt="Armários de cozinha plotados em azul"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></div></div>
+        <div class="bd"><h3>Adesivação de imóveis</h3><p>Sua casa com cara de nova sem obra: plotamos armários, portas, guarda-roupas, paredes e apartamentos inteiros.</p><ul><li>Armários</li><li>Portas</li><li>Guarda-roupa</li><li>Apartamento completo</li></ul></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img src="img/cozinha-marmore.jpg" alt="Adesivo efeito mármore em cozinha"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div></div>
+        <div class="bd"><h3>Cozinhas e banheiros</h3><p>Backsplash, bancadas e banheiras com efeito mármore, pedra ou cimento queimado — banheiro novo sem quebrar nada.</p><ul><li>Efeito mármore</li><li>Cimento queimado</li><li>Banheira</li><li>Bancada</li></ul></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img src="img/estante-frigobar.jpg" alt="Frigobar envelopado em preto fosco"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M9 6v1M9 13v3"/></svg></div></div>
+        <div class="bd"><h3>Envelopamento de móveis e eletros</h3><p>Frigobar, geladeira, bancos e móveis renovados — do vermelho ao preto fosco, com proteção contra riscos e manchas.</p><ul><li>Frigobar</li><li>Geladeira</li><li>Bancos e mesas</li><li>Efeito pedra</li></ul></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img src="img/mapa-mundi.jpg" alt="Papel de parede personalizado mapa-múndi"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m4 16 5-5 4 4 3-3 4 4"/><circle cx="15.5" cy="8.5" r="1.5"/></svg></div></div>
+        <div class="bd"><h3>Papel de parede personalizado</h3><p>Painéis com a sua cara: mapas, paisagens, quartos infantis, cabeceiras e artes exclusivas, em adesivo de alta colagem.</p><ul><li>Quarto infantil</li><li>Cabeceira</li><li>Painel decorativo</li><li>Arte sob medida</li></ul></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img src="img/vitrine.jpg" alt="Adesivação de vitrine de loja"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9 5 3h14l2 6"/><path d="M4 9v12h16V9"/><path d="M3 9h18"/></svg></div></div>
+        <div class="bd"><h3>Vitrines, lojas e eventos</h3><p>Comunicação visual para empresas: vitrines temáticas (como Natal), paredes de lojas, sinalização e decoração de eventos.</p><ul><li>Vitrines</li><li>Lojas e escritórios</li><li>Eventos</li><li>Campanhas sazonais</li></ul></div>
+      </article>
+      <article class="svc reveal">
+        <div class="ph"><img src="img/escada.jpg" alt="Adesivo aplicado em escada"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17h2l2-5h10l2 5h2v3H3z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg></div></div>
+        <div class="bd"><h3>Veículos, janelas e escadas</h3><p>Adesivos e plotagem para carros, vans e caminhões, adesivos de janela e aplicações especiais em escadas e degraus.</p><ul><li>Carros</li><li>Vans e caminhões</li><li>Janelas</li><li>Escadas</li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section why">
+  <div class="wrap">
+    <div class="why-img reveal">
+      <img src="img/cleiton.jpg" alt="Cleiton, da CB Comunicação Visual, durante uma aplicação">
+      <div class="tag">Atendimento direto com quem aplica</div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Por que a CB</span>
+      <h2 style="font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:800;color:var(--navy)">Parece que você trocou tudo — mas foi só adesivo.</h2>
+      <p style="color:var(--muted);margin-top:1rem">Renovar com adesivo é rápido, econômico e limpo. Você escolhe a cor ou textura, a gente cuida do resto com acabamento de quem faz isso há quase duas décadas.</p>
+      <div class="feats">
+        <div class="feat"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 3 7v6c0 5 4 8 9 9 5-1 9-4 9-9V7z"/></svg></div><div><h4>Adesivo automotivo premium</h4><p>Material resistente que pode molhar e aguenta o uso do dia a dia na cozinha e no banheiro.</p></div></div>
+        <div class="feat"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h4>Rápido e sem sujeira</h4><p>Nada de quebra-quebra, poeira ou obra parada. O ambiente fica pronto em pouco tempo.</p></div></div>
+        <div class="feat"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div><h4>Economia de verdade</h4><p>Visual de móvel novo por uma fração do preço de trocar ou reformar.</p></div></div>
+        <div class="feat"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg></div><div><h4>Personalizado do seu jeito</h4><p>Cores lisas, fosco, brilho, madeira, mármore, pedra, cimento queimado ou arte exclusiva.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section ba" id="transformacoes">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Transformações</span>
+      <h2>Do básico ao incrível</h2>
+      <p>Alguns dos resultados favoritos dos nossos clientes.</p>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card reveal"><span class="pill">ANTES → DEPOIS</span><img src="img/banco-pedra.jpg" alt="Banco preto ao lado de banco com adesivo efeito pedra"><div class="cap"><b>Banco preto → efeito pedra</b><span>Envelopamento de banquetas</span></div></div>
+      <div class="ba-card reveal"><span class="pill">FRIGOBAR</span><img src="img/estante-frigobar.jpg" alt="Frigobar preto fosco em estante"><div class="cap"><b>Do vermelho pro preto fosco</b><span>Frigobar novo sem comprar um novo</span></div></div>
+      <div class="ba-card reveal"><span class="pill">COZINHA</span><img src="img/cozinha-cinza.jpg" alt="Cozinha com armários plotados em cinza"><div class="cap"><b>Cozinha toda renovada</b><span>Armários plotados com acabamento liso</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="portfolio">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Portfólio</span>
+      <h2>Trabalhos recentes</h2>
+      <p>Tudo isso feito em Belo Horizonte e região. Clique para ampliar.</p>
+    </div>
+    <div class="gal" id="gal">
+      <figure><img src="img/safari.jpg" alt="" loading="lazy"><figcaption>Painel safári em quarto infantil</figcaption></figure>
+      <figure><img src="img/cozinha-azul.jpg" alt="" loading="lazy"><figcaption>Armários de cozinha plotados em azul</figcaption></figure>
+      <figure><img src="img/banqueta.jpg" alt="" loading="lazy"><figcaption>Plotagem em banquetas</figcaption></figure>
+      <figure><img src="img/cozinha-marmore.jpg" alt="" loading="lazy"><figcaption>Efeito mármore na cozinha</figcaption></figure>
+      <figure><img src="img/armario-cozinha.jpg" alt="" loading="lazy"><figcaption>Adesivo em armário</figcaption></figure>
+      <figure><img src="img/mapa-mundi.jpg" alt="" loading="lazy"><figcaption>Papel de parede mapa-múndi</figcaption></figure>
+      <figure><img src="img/vitrine.jpg" alt="" loading="lazy"><figcaption>Adesivação de vitrine</figcaption></figure>
+      <figure><img src="img/frigobar.jpg" alt="" loading="lazy"><figcaption>Plotagem em frigobar</figcaption></figure>
+      <figure><img src="img/escada.jpg" alt="" loading="lazy"><figcaption>Adesivo em escada</figcaption></figure>
+      <figure><img src="img/cozinha-cinza.jpg" alt="" loading="lazy"><figcaption>Cozinha planejada plotada</figcaption></figure>
+      <figure><img src="img/papel-floral.jpg" alt="" loading="lazy"><figcaption>Aplicação de papel de parede floral</figcaption></figure>
+      <figure><img src="img/aplicacao-loja.jpg" alt="" loading="lazy"><figcaption>Adesivação de parede comercial</figcaption></figure>
+      <figure><img src="img/banco-pedra.jpg" alt="" loading="lazy"><figcaption>Banco com efeito pedra</figcaption></figure>
+      <figure><img src="img/estante-frigobar.jpg" alt="" loading="lazy"><figcaption>Frigobar em preto fosco</figcaption></figure>
+    </div>
+    <div class="gal-cta"><a class="btn btn-outline" href="https://www.instagram.com/cleitonadesivosbhoficial/" target="_blank" rel="noopener">Ver mais no Instagram @cleitonadesivosbhoficial</a></div>
+  </div>
+</section>
+
+<section class="section steps" id="como-funciona">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do orçamento ao resultado</h2>
+    </div>
+    <div class="step-grid">
+      <div class="step reveal"><h4>Chame no WhatsApp</h4><p>Mande fotos e medidas aproximadas do que quer transformar.</p></div>
+      <div class="step reveal"><h4>Escolha o acabamento</h4><p>Ajudamos a definir cor, textura e o melhor material para o seu caso.</p></div>
+      <div class="step reveal"><h4>Aplicação</h4><p>Agendamos e aplicamos com cuidado, sem obra e sem sujeira.</p></div>
+      <div class="step reveal"><h4>Ambiente novo</h4><p>Pronto para usar — e com aquela sensação de que trocou tudo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contato">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Contato</span>
+      <h2 style="font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:800;color:var(--navy)">Vamos transformar o seu espaço?</h2>
+      <p style="color:var(--muted);margin-top:1rem">Faça seu orçamento sem compromisso. Atendemos residências e empresas em Belo Horizonte e região.</p>
+      <div class="cinfo">
+        <a class="ci wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento."><div class="n"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg></div><div><small>WhatsApp</small><b>(31) 99491-6302</b></div></a>
+        <a class="ci" href="https://www.instagram.com/cleitonadesivosbhoficial/" target="_blank" rel="noopener"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></div><div><small>Instagram</small><b>@cleitonadesivosbhoficial</b></div></a>
+        <div class="ci"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><small>Atendimento</small><b>Belo Horizonte / MG e região</b></div></div>
+      </div>
+    </div>
+    <form id="orc" class="reveal">
+      <h3>Peça seu orçamento</h3>
+      <p>Preencha e enviaremos sua mensagem direto no WhatsApp.</p>
+      <div class="fg">
+        <div><label for="nome">Nome</label><input id="nome" required placeholder="Seu nome"></div>
+        <div><label for="bairro">Bairro / Cidade</label><input id="bairro" placeholder="Ex.: Pampulha, BH"></div>
+        <div class="full"><label for="servico">Serviço</label>
+          <select id="servico">
+            <option>Adesivação de armários / cozinha</option>
+            <option>Banheiro / banheira</option>
+            <option>Frigobar / geladeira / móveis</option>
+            <option>Papel de parede personalizado</option>
+            <option>Vitrine / loja / evento</option>
+            <option>Veículo</option>
+            <option>Janela / escada / outro</option>
+          </select></div>
+        <div class="full"><label for="msg">Detalhes</label><textarea id="msg" placeholder="Conte o que você quer transformar, medidas aproximadas, cor ou textura desejada..."></textarea></div>
+      </div>
+      <button class="btn btn-primary" type="submit">Enviar pelo WhatsApp</button>
+      <a id="waGo" class="btn" style="display:none;background:#25d366;color:#fff;width:100%;justify-content:center;margin-top:.8rem;position:relative" target="_blank" rel="noopener">Abrir conversa no WhatsApp →</a>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="flogo"><img src="img/logo.png" alt="CB Comunicação Visual"></div>
+        <p style="max-width:340px">Há mais de 18 anos transformando um simples adesivo em grandes ideias. Adesivação, plotagem e comunicação visual em BH.</p>
+      </div>
+      <div><h5>Serviços</h5><ul><li>Adesivação de imóveis</li><li>Cozinhas e banheiros</li><li>Móveis e eletrodomésticos</li><li>Papel de parede</li><li>Vitrines e veículos</li></ul></div>
+      <div><h5>Fale com a gente</h5><ul><li><a class="wa-link" href="#" data-msg="Olá! Vim pelo site.">WhatsApp (31) 99491-6302</a></li><li><a href="https://www.instagram.com/cleitonadesivosbhoficial/" target="_blank" rel="noopener">Instagram</a></li><li>Belo Horizonte / MG</li></ul></div>
+    </div>
+    <div class="copy"><span>© <span id="ano"></span> CB Comunicação Visual. Todos os direitos reservados.</span><a href="#top">Voltar ao topo ↑</a></div>
+  </div>
+</footer>
+
+<a class="wa wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg></a>
+
+<div class="lb" id="lb"><button class="x" aria-label="Fechar">×</button><button class="p" aria-label="Anterior">‹</button><img alt=""><button class="nx" aria-label="Próxima">›</button><p></p></div>
+
+<script>
+const WA='5531994916302';
+const waUrl=m=>'https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+document.querySelectorAll('.wa-link').forEach(a=>{a.href=waUrl(a.dataset.msg||'Olá!');a.target='_blank';a.rel='noopener'});
+document.getElementById('ano').textContent=new Date().getFullYear();
+
+const h=document.querySelector('header');
+const onS=()=>h.classList.toggle('scrolled',scrollY>40);onS();addEventListener('scroll',onS);
+const menu=document.getElementById('menu');
+document.getElementById('burger').onclick=()=>menu.classList.toggle('open');
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.count,s=el.dataset.suffix||'';let st=null;
+  const step=ts=>{st=st||ts;const p=Math.min((ts-st)/1400,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3))).toLocaleString('pt-BR')+s;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);co.unobserve(el)}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+
+const figs=[...document.querySelectorAll('#gal figure')],lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');let cur=0;
+const openLb=i=>{cur=(i+figs.length)%figs.length;li.src=figs[cur].querySelector('img').src;lp.textContent=figs[cur].querySelector('figcaption').textContent;lb.classList.add('open')};
+figs.forEach((f,i)=>f.onclick=()=>openLb(i));
+lb.querySelector('.x').onclick=()=>lb.classList.remove('open');
+lb.querySelector('.p').onclick=e=>{e.stopPropagation();openLb(cur-1)};
+lb.querySelector('.nx').onclick=e=>{e.stopPropagation();openLb(cur+1)};
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowLeft')openLb(cur-1);if(e.key==='ArrowRight')openLb(cur+1)});
+
+document.getElementById('orc').onsubmit=e=>{e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const m=`Olá! Meu nome é ${v('nome')}.\nGostaria de um orçamento de: ${v('servico')}.`+(v('bairro')?`\nLocal: ${v('bairro')}`:'')+(v('msg')?`\nDetalhes: ${v('msg')}`:'');
+  const l=document.getElementById('waGo');l.href=waUrl(m);l.style.display='flex';
+  try{window.open(waUrl(m),'_blank')}catch(_){}};
+</script>
+</body>
+</html>
