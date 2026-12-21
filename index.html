@@ -57,7 +57,7 @@ header.scrolled .burger{color:var(--navy)}
 
 /* hero */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
-.hero-bg{position:absolute;inset:0;background:url(img/cozinha-azul.jpg) center 35%/cover}
+.hero-bg{position:absolute;inset:0;background:url(img/cozinha-azul-fundo.jpg) center 35%/cover}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,22,58,.96) 0%,rgba(11,31,77,.88) 42%,rgba(21,101,216,.35) 100%)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;padding-top:90px}
 .hero h1{font-size:clamp(2.4rem,5.4vw,4.1rem);font-weight:800;letter-spacing:-.02em}
@@ -206,8 +206,8 @@ footer a:hover{color:#5cc8ff}
 }
 @media (max-width:760px){
   .brand img{height:50px}.brand{font-size:1.05rem}
-  .menu{position:fixed;inset:96px 0 auto 0;background:#fff;flex-direction:column;padding:1.5rem;gap:1.2rem;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-130%);transition:.35s}
-  .menu.open{transform:none}
+  .menu{position:fixed;inset:96px 0 auto 0;background:#fff;flex-direction:column;padding:1.5rem;gap:1.2rem;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-130%);visibility:hidden;transition:.35s}
+  .menu.open{transform:none;visibility:visible}
   .menu a{color:var(--ink)!important}
   .burger{display:block}
   .grid-svc,.ba-grid,.step-grid{grid-template-columns:1fr}
